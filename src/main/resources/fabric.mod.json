@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lander_visuals",
+  "version": "${version}",
+  "name": "LANDER VISUALS",
+  "description": "Purple Galaxy Minecraft Client",
+  "authors": ["LANDER"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.lander.visuals.LanderVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
