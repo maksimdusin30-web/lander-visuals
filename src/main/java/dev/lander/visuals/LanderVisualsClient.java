@@ -16,6 +16,7 @@ public class LanderVisualsClient implements ClientModInitializer {
         openMenuKey = KeyMappingHelper.registerKeyMapping(
             new KeyMapping(
                 "key.lander_visuals.open_menu",
+                InputConstants.Type.KEYBOARD,
                 InputConstants.KEY_U,
                 KeyMapping.Category.MISC
             )
@@ -32,3 +33,4 @@ public class LanderVisualsClient implements ClientModInitializer {
         });
     }
 }
+
